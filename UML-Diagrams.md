@@ -14,7 +14,7 @@ This flowchart shows the process of a theorectical game from its inception to it
 
 ### CLASS DIAGRAM
 
-Sup y'all
+![](https://i.imgur.com/VfRyD53.jpg)
 
 ### SEQUENCE DIAGRAMS
 
