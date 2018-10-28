@@ -6,7 +6,3 @@ the packets are delivered in the same in order in which they were sent because w
 the feedback correctly in order for the game to function optimally. In a smaller game,<br /> 
 such as this, it does not matter much if everything runs over TCP as it small data that<br /> 
 needs to be transferred. 
-
-//Something about IP communication
-
-A static IP and PORT are used in conjunction with TCP.
